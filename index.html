@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffd6e7"><title>Para Cami | Mundo rosa kawaii 🎀</title>
+<style>
+:root{--pink:#f7b4ce;--rose:#c45183;--ink:#70445a;--line:#f3c6d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Arial,sans-serif;background-color:#fff5f9;background-image:radial-gradient(#f7c5d8 1.2px,transparent 1.2px),linear-gradient(145deg,#fff8fb,#ffe4ef 55%,#fff9fc);background-size:18px 18px,cover;overflow-x:hidden}
+button{border:0;border-radius:99px;padding:14px 22px;background:#d85b91;color:white;font-weight:bold;cursor:pointer;box-shadow:0 8px 20px #d85b9133}
+.hero{min-height:100svh;display:grid;place-items:center;padding:24px 16px}
+.hero-card{max-width:700px;width:100%;text-align:center;padding:clamp(28px,7vw,58px) 22px;background:#ffffffdf;border:2px solid white;border-radius:34px;box-shadow:0 18px 55px #a94d7520}
+.kitty{font-size:65px;display:inline-grid;place-items:center;width:116px;height:94px;background:#fff;border:3px solid #f2c4d6;border-radius:48% 48% 44% 44%;position:relative;box-shadow:0 7px 0 #f8dce7}.kitty:before,.kitty:after{content:"";position:absolute;top:-12px;width:38px;height:38px;background:#fff;border:3px solid #f2c4d6;z-index:-1}.kitty:before{left:5px;transform:rotate(-25deg);border-radius:8px 28px 5px 5px}.kitty:after{right:5px;transform:rotate(25deg);border-radius:28px 8px 5px 5px}.bow{position:absolute;right:-17px;top:-17px;color:#df477f;font-size:34px;filter:drop-shadow(0 2px 0 white)}
+.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#b46b89;font-weight:bold}
+h1{font:normal clamp(45px,10vw,76px)/1 Georgia,serif;color:var(--rose);margin:18px 0}
+h2{font:normal clamp(28px,6vw,42px) Georgia,serif;color:#b84e7d;margin:0 0 14px}
+p{font-size:16px;line-height:1.85}.lead,.sub{max-width:620px;margin:0 auto 28px}
+section{max-width:900px;margin:auto;padding:65px 18px}.center{text-align:center}.center h2:before{content:"🎀 ";font-size:.7em}.center h2:after{content:" 🎀";font-size:.7em}
+.card{background:#fffdfd;border:1px solid var(--line);border-radius:26px;padding:clamp(23px,5vw,40px);box-shadow:0 12px 35px #a94d7514}
+.letter p{font:16px/1.9 Georgia,serif}.signature{text-align:right;color:#bd5682;font:italic 22px Georgia,serif}
+.reasons,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.reason{background:white;border:1px solid var(--line);border-radius:22px;padding:22px 14px;text-align:center}
+.reason span{font-size:30px}.reason b{display:block;color:#bd5682;margin:10px}
+.photo{min-height:210px;position:relative;border:2px dashed #e7a6c1;border-radius:22px;background:#fff8fb;display:grid;place-items:center;text-align:center;overflow:hidden;padding:15px}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+.photo span{font-size:14px;line-height:1.6;color:#a65b7d}.photo small{display:block;font-size:11px;margin-top:8px}
+.photo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.tip{background:white;border-radius:15px;padding:13px 15px;font-size:12px;line-height:1.6;color:#8f6679;margin-top:13px}
+.surprise{background:linear-gradient(145deg,#f9c4d9,#ffeaf2);border:1px solid white;border-radius:30px;text-align:center;padding:35px 20px}
+.message{display:none;max-width:590px;margin:22px auto 0;padding:22px;background:white;border-radius:20px;line-height:1.85}
+footer{text-align:center;padding:20px 15px 45px;color:#a8758d;font-size:12px}
+.float{position:fixed;bottom:-40px;z-index:4;pointer-events:none;animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-115vh) rotate(18deg);opacity:0}}
+
+.kitty-message{max-width:780px;margin:0 auto;padding:22px 18px;text-align:center}
+.kitty-stage{position:relative;max-width:760px;margin:0 auto;background:linear-gradient(135deg,#ffe1ee,#fff7fb);border:3px solid #fff;border-radius:30px;overflow:hidden;box-shadow:0 14px 38px #bd568233}
+.kitty-art{display:block;width:100%;height:auto;animation:kittyBob 2.4s ease-in-out infinite;transform-origin:50% 90%}
+.speech{position:relative;display:inline-block;margin:-8px 14px 24px;padding:18px 22px;background:white;border:2px solid #f2a8c5;border-radius:24px;color:#bd3975;font: bold clamp(18px,4vw,27px)/1.4 Georgia,serif;box-shadow:0 7px 0 #f7c8da;animation:speechPop 1.1s ease both}
+.speech:after{content:"";position:absolute;left:50%;bottom:-15px;width:24px;height:24px;background:white;border-right:2px solid #f2a8c5;border-bottom:2px solid #f2a8c5;transform:translateX(-50%) rotate(45deg)}
+.kitty-sparkle{position:absolute;top:10px;right:18px;font-size:28px;animation:twinkle 1.5s ease-in-out infinite alternate}
+@keyframes kittyBob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+@keyframes speechPop{from{opacity:0;transform:scale(.75) translateY(12px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes twinkle{from{transform:scale(.8) rotate(-12deg);opacity:.65}to{transform:scale(1.2) rotate(12deg);opacity:1}}
+@media(prefers-reduced-motion:reduce){.kitty-art,.speech,.kitty-sparkle{animation:none}}
+
+@media(max-width:650px){.reasons,.gallery{grid-template-columns:1fr}.photo{min-height:230px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important}}
+</style></head><body>
+<header class="hero"><div class="hero-card">
+<div class="kitty" aria-label="gatita blanca con moño rosa">🐱<span class="bow">🎀</span></div><div class="eyebrow">Bienvenida a tu mundo kawaii 🎀</div>
+<h1>Para Cami 💗</h1><p class="lead">Un rinconcito inspirado en el mundo tierno de Hello Kitty: moñitos, corazones, flores y mucho cariño. Lo hice pensando en ti, Cami. 💗</p>
+<button onclick="document.querySelector('#carta').scrollIntoView({behavior:'smooth'})">Tengo algo que decirte 💌</button>
+<p style="font-size:12px;color:#a8758d">Hecho con cariño, detallito por detallito ✨</p></div></header>
+<section id="carta"><div class="center sub"><div class="eyebrow">Una carta para ti</div><h2>Quiero hablarte desde el corazón</h2></div>
+<article class="card letter">
+<p>Cami, quiero que sepas que eres alguien muy especial para mí. Me gustan los momentos que hemos compartido, nuestras conversaciones, las risas y esos pequeños detalles que hacen que un día normal se vuelva bonito.</p>
+<p>Sé que también hemos tenido momentos difíciles. No quiero hacer como si nada hubiera pasado ni pedirte que cambies lo que sientes. Quiero aprender a escucharte mejor, reconocer mis errores y demostrar con acciones que puedo cuidar más lo que tenemos.</p>
+<p>Me gustaría que, si tú también lo deseas, podamos volver a compartir momentos tranquilos, hablar sin peleas, reírnos y crear recuerdos nuevos. No tiene que ser todo perfecto; quiero que sea sincero y que los dos nos sintamos queridos y respetados.</p>
+<p>Gracias por ser tú, Cami. Ojalá esta pequeña sorpresa te saque una sonrisa. 💗</p><div class="signature">Con mucho cariño, para ti 🎀</div></article></section>
+<section><div class="center sub"><div class="eyebrow">Pequeñas cosas que valoro</div><h2>Lo bonito de ti 🌷</h2><p>No son promesas enormes: son detalles que quiero seguir apreciando.</p></div>
+<div class="reasons"><div class="reason"><span>🌸</span><b>Tu forma de ser</b><small>Lo especial que te hace única.</small></div>
+<div class="reason"><span>😊</span><b>Tu sonrisa</b><small>Un recuerdo que alegra mis días.</small></div>
+<div class="reason"><span>💞</span><b>Los momentos juntos</b><small>Todo lo bonito que compartimos.</small></div></div></section>
+<section><div class="center sub"><div class="eyebrow">Nuestra pequeña galería</div><h2>Recuerditos de nosotros 📸</h2><p>Agrega tres fotos especiales tocando los cuadros.</p></div>
+<div class="gallery"><label class="photo"><img alt="Recuerdo uno"><span>🌷 Un momento bonito<small>Toca para elegir una foto</small></span><input type="file" accept="image/*"></label>
+<label class="photo"><img alt="Recuerdo dos"><span>💗 Una sonrisa<small>Toca para elegir una foto</small></span><input type="file" accept="image/*"></label>
+<label class="photo"><img alt="Recuerdo tres"><span>✨ Un recuerdo especial<small>Toca para elegir una foto</small></span><input type="file" accept="image/*"></label></div>
+<div class="tip"><b>Importante:</b> las fotos seleccionadas aquí solo se muestran en tu dispositivo. Para que Cami las vea en el enlace público, hay que subirlas al repositorio junto al archivo de la página. Te puedo guiar con eso.</div></section>
+<section><div class="surprise"><div style="font-size:42px">🎀💌🎀</div><div class="eyebrow">Una invitación sin presión</div>
+<h2>¿Te gustaría que nos viéramos?</h2><p>Me encantaría compartir un ratito contigo, conversar con calma y quizá crear un recuerdo bonito más. Solo si a ti también te apetece. 💗</p>
+<button id="open">Descubrir mi último mensajito</button><div class="message" id="msg"><b>Quiero que volvamos a intentarlo ❤️</b><br><br>Si tú también quieres, me gustaría que lo intentemos poco a poco, con paciencia, respeto y cambios reales. No tienes que responder ahora. Lo que sientes importa y quiero escucharte.</div></div></section>
+
+<section class="kitty-message" aria-label="Mensaje animado para Camila">
+  <div class="center sub"><div class="eyebrow">Un mensajito especial para ti</div><h2>¡Mira quién vino a saludarte! 🎀</h2></div>
+  <div class="kitty-stage">
+    <span class="kitty-sparkle">✨💗</span>
+    <img class="kitty-art" src="camila-luis-animacion.png" alt="Gatita blanca con un gran moño rosa sosteniendo un corazón y un mensaje para Camila">
+  </div>
+  <div class="speech">¡Camila, Luis te ama con todo su corazoncito! ❤️</div>
+</section>
+
+<footer>Un detallito kawaii para Cami · Moñitos, corazones y cariño 🎀</footer>
+<script>
+document.querySelectorAll('.photo input').forEach(input=>input.addEventListener('change',()=>{const f=input.files&&input.files[0];if(!f)return;const im=input.parentElement.querySelector('img');im.src=URL.createObjectURL(f);im.style.display='block';input.parentElement.querySelector('span').style.display='none'}));
+document.getElementById('open').addEventListener('click',()=>{document.getElementById('msg').style.display='block';document.getElementById('open').textContent='Un mensajito para ti 💗'});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{const e=document.createElement('span');e.className='float';e.textContent=['💗','🎀','♡','🌸'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(15+Math.random()*16)+'px';e.style.animationDuration=(8+Math.random()*5)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),14000)},1100);
+</script></body></html>
